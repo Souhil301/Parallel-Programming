@@ -1,0 +1,98 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+venv/
+ENV/
+env/
+.env/
+.venv/
+.pytest_cache/
+
+# Conda / Mamba
+.conda/
+conda-meta/
+mamba-root/
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+.Ruserdata
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Workflow engines / HPC tools
+.snakemake/
+.nextflow/
+.nextflow.log
+work/
+.report/
+*.snakejob
+
+# Cluster / batch job outputs
+*.o*
+*.e*
+slurm-*
+sbatch-*
+qsub-*
+PBS*
+*.pbs
+*.out
+*.err
+
+# Common bioinformatics large files (typically not tracked)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fa
+*.fa.gz
+*.fai
+*.bam
+*.bai
+*.cram
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bed
+*.bed.gz
+*.bigWig
+*.bw
+*.hic
+
+# Databases, caches, intermediate results and logs
+*.sqlite
+*.db
+*.tsv
+*.csv
+results/
+output/
+tmp/
+scratch/
+cache/
+logs/
+
+# Build artifacts / archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# IDEs / editors
+.vscode/
+.idea/
+*.iml
